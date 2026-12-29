@@ -1,3 +1,5 @@
+Last updated: 2026-12-18
+
 # مكتبة numa للغة APL
 
 مكتبة numa للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `numa`.
